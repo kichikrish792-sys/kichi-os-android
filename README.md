@@ -1,2 +1,2 @@
-# kichi-os-android
-KICHI OS V1 Spatial Launcher
+# Kichi OS V1 — Android launcher prototype
+Open this folder in Android Studio, install Android SDK 35 when prompted, sync Gradle (JDK 17), then Build > Build APK(s). Install the debug APK on your own phone. Settings > Apps > Default apps > Home app > Kichi OS V1. Switch back using the same settings. Spatial Mode opens the existing GitHub site in the browser, preserving browser WebXR support where available. Installed apps launch normally, not in spatial windows. Hide settings affect only this launcher. No root required. This source has not been compiled or device tested. AI world generation, floor portal, dedicated store and native spatial app windows are not implemented by this launcher.
