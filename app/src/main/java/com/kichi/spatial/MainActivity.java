@@ -39,6 +39,14 @@ public class MainActivity extends Activity {
         super.onCreate(state);
         prefs = getSharedPreferences("visibility", MODE_PRIVATE);
         build();
+        // The app icon enters the workspace. Android Home keeps the native launcher.
+        if (state == null && !getIntent().hasCategory(Intent.CATEGORY_HOME)) {
+            enterSpatialMode();
+        }
+    }
+
+    private void enterSpatialMode() {
+        launch(new Intent(this, SpatialActivity.class));
     }
 
     @Override public void onResume() {
@@ -82,8 +90,7 @@ public class MainActivity extends Activity {
         }
         setContentView(root);
         getLayoutInflater().inflate(R.layout.kichi_header, root, true);
-        button(root, "Enter Spatial Mode", () -> launch(new Intent(Intent.ACTION_VIEW,
-                Uri.parse("https://kichikrish792-sys.github.io/kichi-os/"))));
+        button(root, "Enter Spatial Mode", this::enterSpatialMode);
         button(root, "Switch default Home app", () -> launch(new Intent(Settings.ACTION_HOME_SETTINGS)));
         button(root, "Play Store", () -> launch(new Intent(Intent.ACTION_VIEW,
                 Uri.parse("market://search?q=apps&c=apps"))));
