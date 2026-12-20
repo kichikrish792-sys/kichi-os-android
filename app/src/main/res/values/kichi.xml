@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kichi OS V1</string>
+    <string name="brand_name">KICHI OS V1</string>
+    <string name="launcher_name">Spatial Launcher</string>
+    <color name="launch_black">#000000</color>
+    <color name="kichi_cyan">#30D9F3</color>
+    <style name="KichiTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/launch_black</item>
+        <item name="android:colorAccent">@color/kichi_cyan</item>
+        <item name="android:statusBarColor">@color/launch_black</item>
+        <item name="android:navigationBarColor">@color/launch_black</item>
+    </style>
+    <style name="KichiLaunch" parent="@style/KichiTheme">
+        <item name="android:windowBackground">@drawable/kichi_launch</item>
+    </style>
+</resources>

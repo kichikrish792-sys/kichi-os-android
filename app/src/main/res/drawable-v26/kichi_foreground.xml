@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep both ears and the far tips of the K inside the adaptive icon safe circle. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="18%"
+    android:insetRight="20%"
+    android:insetTop="19%"
+    android:insetBottom="19%"
+    android:drawable="@drawable/kichi_fox_k" />
